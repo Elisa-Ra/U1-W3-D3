@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="stylesheet" href="./assets/reset.css" />
+    <link rel="stylesheet" href="./assets/style.css" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Roboto+Slab:wght@100..900&display=swap"
+      rel="stylesheet"
+    />
+    <title>To-do List</title>
+  </head>
+  <body>
+    <header><h1>TO-DO LIST</h1></header>
+    <main>
+      <form id="main-form">
+        <div class="input-margin">
+          <label for="task">Attività:</label>
+          <input id="task" type="text" required maxlength="25" />
+        </div>
+        <div>
+          <button type="submit" class="buttons">AGGIUNGI</button>
+        </div>
+      </form>
+      <section id="to-do-list"></section>
+    </main>
+    <footer><p>Copyright: Elisa Raeli</p></footer>
+    <script src="./scripts/script.js"></script>
+  </body>
+</html>
